@@ -17,3 +17,6 @@ stress — as the primary driver of smoking initiation.
 
 ## Authors
 Taim Salimoun et al. — Constructor University
+
+## Live Version
+[View Research Poster](https://taim-ss.github.io/University-Research-Poster/research-poster.html)
