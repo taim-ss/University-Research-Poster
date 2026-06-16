@@ -15,6 +15,11 @@ stress — as the primary driver of smoking initiation.
 - Analysis segmented by stress level and peer network size
 - Output: academic research poster
 
+## SQL Analysis Layer
+See [`sql/`](sql/) for a reproducible SQL companion to this research —
+the poster's headline findings regenerated directly from the survey data
+using SQLite queries (aggregation, cross-tabulation, conditional counting).
+
 ## Authors
 Taim Salimoun et al. — Constructor University
 
