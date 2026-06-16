@@ -1,0 +1,84 @@
+respondent_id,is_smoker,smoking_onset,friends_who_smoke,stress_level,daily_stress_score
+1,Yes,After university,Most,Extreme,3
+2,Yes,After university,Most,Extreme,4
+3,Yes,After university,Half,Moderate,4
+4,Yes,After university,Most,Extreme,4
+5,Yes,After university,Half,Moderate,3
+6,Yes,After university,Most,Moderate,3
+7,Yes,After university,All,Extreme,4
+8,Yes,After university,Half,Extreme,3
+9,Yes,After university,Few,Extreme,4
+10,Yes,After university,None,Extreme,3
+11,Yes,After university,None,Moderate,3
+12,Yes,After university,None,Moderate,4
+13,Yes,After university,None,High,3
+14,Yes,Before university,All,High,3
+15,Yes,Before university,Half,High,3
+16,Yes,Before university,All,Slight,4
+17,Yes,Before university,Few,Moderate,4
+18,Yes,Before university,Most,Moderate,4
+19,Yes,Before university,Few,High,3
+20,Yes,Before university,Most,Slight,4
+21,Yes,Before university,Most,Slight,3
+22,Yes,Before university,Few,Moderate,3
+23,Yes,Before university,Most,Moderate,3
+24,Yes,Before university,Few,High,3
+25,Yes,Before university,Half,Slight,3
+26,Yes,Before university,All,Moderate,4
+27,No,N/A,Most,Extreme,4
+28,No,N/A,All,Moderate,4
+29,No,N/A,Half,Slight,4
+30,No,N/A,Half,Slight,5
+31,No,N/A,None,Moderate,4
+32,No,N/A,None,Slight,4
+33,No,N/A,Most,Extreme,4
+34,No,N/A,All,Moderate,5
+35,No,N/A,All,Moderate,4
+36,No,N/A,Most,Extreme,4
+37,No,N/A,Most,Extreme,4
+38,No,N/A,None,High,3
+39,No,N/A,Half,Slight,4
+40,No,N/A,Few,Extreme,3
+41,No,N/A,All,Slight,4
+42,No,N/A,Few,Moderate,5
+43,No,N/A,Half,Slight,3
+44,No,N/A,Half,High,5
+45,No,N/A,None,Slight,4
+46,No,N/A,Few,Moderate,4
+47,No,N/A,All,High,4
+48,No,N/A,All,Extreme,4
+49,No,N/A,All,Extreme,3
+50,No,N/A,Few,Extreme,4
+51,No,N/A,Few,High,4
+52,No,N/A,All,Moderate,4
+53,No,N/A,Few,Moderate,5
+54,No,N/A,Most,Slight,5
+55,No,N/A,None,Slight,4
+56,No,N/A,None,High,4
+57,No,N/A,Most,High,5
+58,No,N/A,All,Extreme,4
+59,No,N/A,All,Moderate,4
+60,No,N/A,Few,Moderate,5
+61,No,N/A,All,Slight,4
+62,No,N/A,Few,Moderate,4
+63,No,N/A,None,High,5
+64,No,N/A,Most,Moderate,4
+65,No,N/A,None,Moderate,4
+66,No,N/A,Half,Moderate,4
+67,No,N/A,Half,Moderate,5
+68,No,N/A,Half,Moderate,3
+69,No,N/A,None,Slight,5
+70,No,N/A,Half,High,4
+71,No,N/A,None,Slight,5
+72,No,N/A,None,High,4
+73,No,N/A,Few,Slight,4
+74,No,N/A,Most,High,4
+75,No,N/A,Few,High,4
+76,No,N/A,None,Extreme,4
+77,No,N/A,Most,Slight,5
+78,No,N/A,All,Slight,3
+79,No,N/A,Most,Extreme,3
+80,No,N/A,None,Slight,4
+81,No,N/A,None,Slight,4
+82,No,N/A,Most,High,5
+83,No,N/A,All,Extreme,5
