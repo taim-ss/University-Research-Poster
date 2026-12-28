@@ -2,7 +2,7 @@
 
 SQL companion to the research poster **"The Influence of Campus Life on Students'
 Smoking Behavior"** (Constructor University, 2025-26). It reproduces the poster's
-headline findings directly from the survey data using SQL.
+headline findings from data reconstructed from the poster's totals, using SQL.
 
 > **Data note:** `data/survey_responses.csv` is an 83-row dataset **reconstructed
 > from the poster's published aggregates** so the queries reproduce the reported

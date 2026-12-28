@@ -6,8 +6,8 @@ Quantitative research investigating how campus environment influences
 student smoking behaviour at Constructor University.
 
 ## Key Finding
-60% of new university smokers cited peer social norms — not academic 
-stress — as the primary driver of smoking initiation.
+60% of new university smokers have friends who smoke. Non-smokers reported higher daily stress
+than smokers (3.95 vs 3.4 of 5).
 
 ## Methodology
 - Campus-wide survey via Google Forms
@@ -17,8 +17,8 @@ stress — as the primary driver of smoking initiation.
 
 ## SQL Analysis Layer
 See [`sql/`](sql/) for a reproducible SQL companion to this research —
-the poster's headline findings regenerated directly from the survey data
-using SQLite queries (aggregation, cross-tabulation, conditional counting).
+the poster's headline findings reproduced from data reconstructed from
+the poster's totals, using SQLite queries (aggregation, cross-tabulation, conditional counting).
 
 ## Authors
 Taim Salimoun et al. — Constructor University
